@@ -1,22 +1,27 @@
-# Hi, I'm Spoorthi Padmakala 👋
+# Hi, I'm Spoorthi 👋
 
-🎓 B.Tech 2nd Year | Artificial Intelligence & Data Science
+B.Tech Student | AI & Data Science
 
-### 🛠️ My Tech Stack
+Learning to build cool things with code. I love solving problems and learning new technologies every day.
+
+### 🚀 Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-### 🚀 Currently Exploring
-- Data Structures & Algorithms
-- Artificial Intelligence
-- Machine Learning
-- Data Science
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=spoorthipadmakala&show_icons=true&theme=tokyonight)
+### 🌱 Currently Exploring
 
-## 🔥 GitHub Streak
+- Python & Java - Deep Learning
+- Data Science & AI Concepts
+- Problem Solving & DSA
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=spoorthipadmakala&theme=tokyonight)
+### 🔥 GitHub Streak
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=spoorthipadmakala&theme=tokyonight)
+
+### 📫 Let's Connect
+
+Feel free to check out my repositories and follow my journey!
