@@ -1,4 +1,4 @@
-# Hi, I'm SpoorthiPadmakala 👋
+# Hi, I'm Spoorthi Padmakala 👋
 
 B.Tech Student | AI & Data Science
 
