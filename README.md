@@ -23,5 +23,22 @@ Learning to build cool things with code. I love solving problems and learning ne
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=spoorthipadmakala&theme=tokyonight)
 
 ### 📫 Let's Connect
+🤝 Connect With Me
+
+💼 GitHub: @spoorthipadmakala
+🎯 My Goals
+
+Improve my programming skills.
+
+Solve coding problems regularly.
+
+Build real-world projects.
+
+Contribute to open-source projects.
+
+Become a skilled Python Developer
+✨ My Motto
+
+"Dream Big, Learn Every Day, Build Something Amazing!" 🚀
 
 Feel free to check out my repositories and follow my journey!
