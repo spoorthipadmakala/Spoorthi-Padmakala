@@ -15,6 +15,14 @@
 - Artificial Intelligence
 - Machine Learning
 - Data Science
-### 📊 GitHub Stats
-GitHub Stats link
-Top Languages link
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=spoorthipadmakala&show_icons=true&theme=tokyonight)
+
+## 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=spoorthipadmakala&layout=compact&theme=tokyonight)
+
+## 🔥 GitHub Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=spoorthipadmakala&theme=tokyonight)
